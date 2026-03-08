@@ -1,0 +1,92 @@
+name: Bug Report
+description: Report a bug in Tidy Desk App
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug. Please fill out the fields below so we can investigate effectively.
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Tidy Desk App Version
+      description: Found in the app's About dialog or snap info.
+      placeholder: "e.g. 1.2.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: host-os
+    attributes:
+      label: Host Operating System
+      description: The OS where Tidy Desk App is installed.
+      options:
+        - Linux (Snap)
+        - Linux (Other)
+        - macOS
+        - Windows
+    validations:
+      required: true
+
+  - type: input
+    id: host-os-version
+    attributes:
+      label: Host OS Version
+      description: Distribution and version, or macOS/Windows version.
+      placeholder: "e.g. Ubuntu 24.04, macOS 15.2, Windows 11 23H2"
+    validations:
+      required: true
+
+  - type: input
+    id: remote-os
+    attributes:
+      label: Remote Device OS
+      description: The operating system of the device you are connecting to.
+      placeholder: "e.g. macOS 15.1, Windows 11, Ubuntu 24.04"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear description of the bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Exact steps to reproduce the behavior.
+      placeholder: |
+        1. Open Tidy Desk App
+        2. Connect to device...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Logs, screenshots, or any other relevant information.
+    validations:
+      required: false

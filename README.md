@@ -1,6 +1,6 @@
 # Tidy Desk App -- Community and Support
 
-Welcome. This repository is the public hub for **Tidy Desk App**. It provides community keymap configurations, setup guides, and a place to report issues.
+Welcome - This repository is the public hub for **Tidy Desk App**. It provides community keymap configurations, setup guides, and a place to report issues.
 
 ---
 
